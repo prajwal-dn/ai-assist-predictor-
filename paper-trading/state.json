@@ -1,33 +1,33 @@
 {
   "pairs": {
     "SOL-USD": {
-      "closed_trades": 113,
-      "equity": 9618.681846944157,
-      "last_processed_candle": "2026-12-04T15:00:00",
-      "losses": 61,
+      "closed_trades": 114,
+      "equity": 9520.233712559102,
+      "last_processed_candle": "2026-12-04T22:00:00",
+      "losses": 62,
       "position": {
-        "atr_at_signal": 1.2546998915119498,
+        "atr_at_signal": 1.7833287818394599,
         "bars_held": 0,
-        "confidence": 0.7378363609313965,
+        "confidence": 0.7167925834655762,
         "direction": "BUY",
-        "entry_candle_start": "2026-12-04T16:00:00",
-        "entry_price": 64.1500015258789,
-        "entry_time": "2026-12-04T16:53:38+00:00",
+        "entry_candle_start": "2026-12-04T23:00:00",
+        "entry_price": 57.63999938964844,
+        "entry_time": "2026-12-04T23:49:24+00:00",
         "horizon": 4,
-        "prob_down": 0.2621636390686035,
-        "prob_up": 0.7378363609313965,
-        "quantity": 51.10747683975843,
-        "risk_amount_quote": 96.18681846944158,
-        "signal_candle_start": "2026-12-04T15:00:00",
-        "signal_time": "2026-12-04T16:00:00",
-        "stop_loss": 62.26795168861098,
-        "take_profit": 67.91410120041476
+        "prob_down": 0.28320741653442383,
+        "prob_up": 0.7167925834655762,
+        "quantity": 35.58974957210532,
+        "risk_amount_quote": 95.20233712559103,
+        "signal_candle_start": "2026-12-04T22:00:00",
+        "signal_time": "2026-12-04T23:00:00",
+        "stop_loss": 54.96500621688925,
+        "take_profit": 62.98998573516682
       },
-      "realized_pnl_quote": -381.3181530558464,
+      "realized_pnl_quote": -479.76628744090186,
       "starting_balance": 10000.0,
       "wins": 52
     }
   },
   "schema_version": 1,
-  "updated_at_utc": "2026-12-04T16:53:38+00:00"
+  "updated_at_utc": "2026-12-04T23:49:24+00:00"
 }
