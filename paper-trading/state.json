@@ -3,11 +3,11 @@
     "SOL-USD": {
       "closed_trades": 141,
       "equity": 9987.848826637395,
-      "last_processed_candle": "2026-12-18T21:00:00",
+      "last_processed_candle": "2026-12-19T00:00:00",
       "losses": 73,
       "position": {
         "atr_at_signal": 0.7219974375962449,
-        "bars_held": 0,
+        "bars_held": 2,
         "confidence": 0.8303161859512329,
         "direction": "BUY",
         "entry_candle_start": "2026-12-18T22:00:00",
@@ -29,5 +29,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at_utc": "2026-12-18T22:42:05+00:00"
+  "updated_at_utc": "2026-12-19T01:59:57+00:00"
 }
